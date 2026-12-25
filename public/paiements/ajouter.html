@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Nouveau paiement | Kraya</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+    <body>
+
+        <header>
+            <div class="barre">
+                <a class="logo" href="../clients/index.html">Kraya<span>.</span></a>
+                <nav aria-label="Menu principal">
+                    <a href="../clients/index.html">Clients</a>
+                    <a href="../vehicules/index.html">Véhicules</a>
+                    <a href="../reservations/index.html">Réservations</a>
+                    <a href="../paiements/index.html" class="actif">Paiements</a>
+                    <a href="../entretiens/index.html">Entretiens</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div class="fiche">
+                <a href="../paiements/index.html">← Retour aux paiements</a>
+                <h1>Nouveau paiement</h1>
+
+                <form method="post">
+                    <label for="reservation">Réservation</label>
+                    <select id="reservation" name="reservation">
+                        <option value="">Choisir une réservation</option>
+                        <option value="1">N° 1 · Ahmed Alami · Reste 70000 ct</option>
+                        <option value="2">N° 2 · Salma Berrada · Reste 30000 ct</option>
+                        <option value="3">N° 3 · Youssef El Amrani · Reste 210000 ct</option>
+                        <option value="4">N° 4 · Hanae Idrissi · Reste 0 ct</option>
+                    </select>
+                    <div class="ligne">
+                        <div>
+                            <label for="montant">Montant (centimes)</label>
+                            <input id="montant" name="montant" type="number" value="">
+                        </div>
+                        <div>
+                            <label for="date">Date</label>
+                            <input id="date" name="date" type="date" value="">
+                        </div>
+                    </div>
+                    <label for="mode">Mode de paiement</label>
+                    <select id="mode" name="mode">
+                        <option value="especes">Espèces</option>
+                        <option value="carte">Carte</option>
+                        <option value="virement">Virement</option>
+                    </select>
+                    <button type="submit" disabled>Vérifier le paiement</button>
+                </form>
+            </div>
+        </main>
+
+        <footer>
+            <span>Kraya · Location de voitures à Nador</span>
+            <span>Maquette HTML · Formulaires inactifs</span>
+        </footer>
+    </body>
+</html>

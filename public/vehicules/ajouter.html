@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Nouveau véhicule | Kraya</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+    <body>
+
+        <header>
+            <div class="barre">
+                <a class="logo" href="../clients/index.html">Kraya<span>.</span></a>
+                <nav aria-label="Menu principal">
+                    <a href="../clients/index.html">Clients</a>
+                    <a href="../vehicules/index.html" class="actif">Véhicules</a>
+                    <a href="../reservations/index.html">Réservations</a>
+                    <a href="../paiements/index.html">Paiements</a>
+                    <a href="../entretiens/index.html">Entretiens</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div class="fiche">
+                <a href="../vehicules/index.html">← Retour aux véhicules</a>
+                <h1>Nouveau véhicule</h1>
+
+                <form method="post">
+                    <div class="ligne">
+                        <div>
+                            <label for="marque">Marque</label>
+                            <input id="marque" name="marque" type="text" placeholder="Renault" value="">
+                        </div>
+                        <div>
+                            <label for="modele">Modèle</label>
+                            <input id="modele" name="modele" type="text" placeholder="Clio" value="">
+                        </div>
+                    </div>
+                    <label for="immatriculation">Immatriculation</label>
+                    <input id="immatriculation" name="immatriculation" type="text" placeholder="12345-A-6" value="">
+                    <label for="prix_jour">Prix par jour en centimes</label>
+                    <input id="prix_jour" name="prix_jour" type="number" placeholder="30000" value="">
+                    <small>Entre 20000 et 80000 centimes.</small>
+                    <button type="submit" disabled>Vérifier le véhicule</button>
+                </form>
+            </div>
+        </main>
+
+        <footer>
+            <span>Kraya · Location de voitures à Nador</span>
+            <span>Maquette HTML · Formulaires inactifs</span>
+        </footer>
+    </body>
+</html>

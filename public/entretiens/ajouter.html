@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Nouvel entretien | Kraya</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+    <body>
+
+        <header>
+            <div class="barre">
+                <a class="logo" href="../clients/index.html">Kraya<span>.</span></a>
+                <nav aria-label="Menu principal">
+                    <a href="../clients/index.html">Clients</a>
+                    <a href="../vehicules/index.html">Véhicules</a>
+                    <a href="../reservations/index.html">Réservations</a>
+                    <a href="../paiements/index.html">Paiements</a>
+                    <a href="../entretiens/index.html" class="actif">Entretiens</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div class="fiche">
+                <a href="../entretiens/index.html">← Retour aux entretiens</a>
+                <h1>Nouvel entretien</h1>
+
+                <form method="post">
+                    <label for="vehicule">Véhicule</label>
+                    <select id="vehicule" name="vehicule">
+                        <option value="">Choisir un véhicule</option>
+                        <option value="1">Renault Clio · 12345-A-6</option>
+                        <option value="2">BMW X5 · 23456-B-6</option>
+                        <option value="3">Dacia Logan · 34567-C-6</option>
+                    </select>
+                    <label for="type">Type d’entretien</label>
+                    <input id="type" name="type" type="text" placeholder="Vidange" value="">
+                    <div class="ligne">
+                        <div>
+                            <label for="date">Date</label>
+                            <input id="date" name="date" type="date" value="">
+                        </div>
+                        <div>
+                            <label for="cout">Coût (centimes)</label>
+                            <input id="cout" name="cout" type="number" placeholder="35000" value="">
+                        </div>
+                    </div>
+                    <button type="submit" disabled>Vérifier l’entretien</button>
+                </form>
+            </div>
+        </main>
+
+        <footer>
+            <span>Kraya · Location de voitures à Nador</span>
+            <span>Maquette HTML · Formulaires inactifs</span>
+        </footer>
+    </body>
+</html>

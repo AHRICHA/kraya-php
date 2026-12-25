@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Nouveau client | Kraya</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+    <body>
+
+        <header>
+            <div class="barre">
+                <a class="logo" href="../clients/index.html">Kraya<span>.</span></a>
+                <nav aria-label="Menu principal">
+                    <a href="../clients/index.html" class="actif">Clients</a>
+                    <a href="../vehicules/index.html">Véhicules</a>
+                    <a href="../reservations/index.html">Réservations</a>
+                    <a href="../paiements/index.html">Paiements</a>
+                    <a href="../entretiens/index.html">Entretiens</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div class="fiche">
+                <a href="../clients/index.html">← Retour aux clients</a>
+                <h1>Nouveau client</h1>
+
+                <form method="post">
+                    <div class="ligne">
+                        <div>
+                            <label for="nom">Nom</label>
+                            <input id="nom" name="nom" type="text" placeholder="Alami">
+                        </div>
+                        <div>
+                            <label for="prenom">Prénom</label>
+                            <input id="prenom" name="prenom" type="text" placeholder="Ahmed">
+                        </div>
+                    </div>
+                    <label for="telephone">Téléphone</label>
+                    <input id="telephone" name="telephone" type="tel" placeholder="0600000000">
+                    <small>10 chiffres, en commençant par 06.</small>
+                    <button type="submit" disabled>Vérifier le client</button>
+                </form>
+            </div>
+        </main>
+
+        <footer>
+            <span>Kraya · Location de voitures à Nador</span>
+            <span>Maquette HTML · Formulaires inactifs</span>
+        </footer>
+    </body>
+</html>
