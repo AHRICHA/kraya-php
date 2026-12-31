@@ -1,3 +1,16 @@
+<?php
+require_once __DIR__ . "/../../config/db.php";
+
+$pdo = db();
+
+$stmt = $pdo -> prepare("select * from client") ;
+$stmt -> execute();
+
+$clients = $stmt -> fetchAll(PDO::FETCH_ASSOC) ;
+
+
+
+?>
 <!doctype html>
 <html lang="fr">
     <head>
@@ -10,9 +23,9 @@
 
         <header>
             <div class="barre">
-                <a class="logo" href="../clients/index.html">Kraya<span>.</span></a>
+                <a class="logo" href="../clients/index.php">Kraya<span>.</span></a>
                 <nav aria-label="Menu principal">
-                    <a href="../clients/index.html" class="actif">Clients</a>
+                    <a href="../clients/index.php" class="actif">Clients</a>
                     <a href="../vehicules/index.html">Véhicules</a>
                     <a href="../reservations/index.html">Réservations</a>
                     <a href="../paiements/index.html">Paiements</a>

@@ -2,7 +2,7 @@
 
 ## Maquette de l’agence Kraya à Nador
 
-Ouvrir [la liste des clients](public/clients/index.html) dans un navigateur. Le menu mène aux véhicules, aux réservations, aux paiements et aux entretiens.
+Lancer le serveur avec `demarrer.cmd`, puis ouvrir [la liste des clients](http://127.0.0.1:8070/clients/index.php). Le menu mène aux véhicules, aux réservations, aux paiements et aux entretiens.
 
 Les pages HTML utilisent [une feuille de style commune](public/style.css). Les données sont fictives. La recherche, les filtres et les envois de formulaires sont désactivés.
 
